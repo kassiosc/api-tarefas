@@ -671,16 +671,3 @@ Vale avisar a turma:
 - [ ] `node cliente/cliente-fetch.js https://SUA-URL.onrender.com` conclui com sucesso
 
 ---
-
-## 9. Desafios extras para a turma
-
-1. **Novo campo:** adicione `prioridade` (`"baixa" | "media" | "alta"`) no `schema.prisma`, valide no controller, faça o deploy e crie testes no Postman para ele.
-2. **Busca por texto:** `GET /tarefas?busca=aula` (dica: `where: { titulo: { contains: busca } }`).
-3. **PATCH:** crie `PATCH /tarefas/:id/concluir`, que alterna `concluida` entre `true` e `false`.
-4. **Front-end:** uma página HTML que usa as funções do `cliente-fetch.js` para listar e cadastrar tarefas, publicada como **Static Site** no Render (lembre-se do `CORS_ORIGIN`).
-5. **Teste de desempenho:** no Runner, rode a coleção com 10 iterações e compare o tempo médio local × Render.
-6. **Migração para o Prisma 7 (avançado):** numa branch separada, atualize para o 7 seguindo o guia oficial de upgrade. Você vai criar o `prisma.config.ts`, mover a URL do banco para ele, instalar o adapter do MySQL e passá-lo ao `PrismaClient`. Depois, rode a coleção do Postman para provar que nada quebrou e compare quantos arquivos e pacotes mudaram.
-
----
-
-*Material de apoio às aulas. Prof. Onicio Lemos.*
